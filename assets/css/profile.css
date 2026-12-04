@@ -174,6 +174,8 @@ html.photo-modal-open { overflow: hidden; }
 
 /* Preserve the full portrait, including Chuyi on the shoulder. */
 .author__avatar img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.sidebar .author__pronunciation { margin: 0 0 .2rem; color: var(--global-text-color-light); font-size: .75rem; font-style: italic; }
+.author__pronunciation span { display: inline-block; }
 @media (max-width: 1023px) { div.author__avatar { width: 76px; } }
 
 .home-interest-list { padding-left: 1.1rem; }
